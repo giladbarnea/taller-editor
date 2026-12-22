@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-10-20T11-25
+last_updated: 2026-12-22T19-30
 ---
 
 # Taller editor
@@ -8,7 +8,7 @@ The editor grows one wrapped text row at a time. Its borders and autocomplete sh
 
 Pi enforces a minimum of five visible text rows. Extremely short windows or large completion menus can therefore exceed the limit or leave fewer than eight chat rows. The draft remains scrollable and keeps its cursor visible.
 
-The extension uses Pi's custom-editor API and native wrapping, editing, and scrolling. Pi 1.3.0 has no editor-height option, so the extension changes the terminal-row value only during native editor rendering. It measures the input dock through Pi's public component tree. Tests use Pi's real fullscreen layout.
+The extension uses Pi's custom-editor API and native wrapping, editing, and scrolling. Pi 1.10 and 1.11 have no editor-height option, so the extension changes the terminal-row value only during native editor rendering. It measures the input dock through Pi's public component tree. Tests use Pi's real fullscreen layout.
 
 ## Install from GitHub
 
